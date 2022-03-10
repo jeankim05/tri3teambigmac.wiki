@@ -1,0 +1,1 @@
+Team Big Mac plans to create a wiki page for a club on Del Norte called Project Protect Our Ocean. This club works to spread awareness on the Ocean and help keep it clean. This website will be used as a way for them to spread their information and influence to more audiences, and give them a base of operations.
