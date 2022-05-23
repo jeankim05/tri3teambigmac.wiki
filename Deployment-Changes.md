@@ -14,7 +14,7 @@
 4) Find button that says "Connect" - Connect either through SSH Client or built-in Amazon client (EC2 Instance Connect)
 5) If connecting through SSH (Command Prompt), do "cd * file directory that the .pem file is in *" then copy and paste the example below #4 into your prompt
 
-Update Procedure:
+## Update Procedure:
 1) cd ~/tri3teambigmac
 2) git pull
 3) pip install -r requirements.txt
